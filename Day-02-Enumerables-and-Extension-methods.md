@@ -1,4 +1,5 @@
-## Day 01 - Generics, Extension Methods
+## Day 02 - Enumerables and Extension methods
+
 ### Projects:
 |     |     |
 | --- | --- |
