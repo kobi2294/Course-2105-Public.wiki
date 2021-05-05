@@ -18,3 +18,42 @@ Take the following string `"00:45,01:32,02:18,03:01,03:44,04:31,05:19,06:01,06:4
 
 ### Question 6
 Take the following string `"2,5,7-10,11,17-18"` and turn it into an IEnumerable of integers: 2 5 7 8 9 10 11 17 18
+
+## Level 2
+
+### Question 7
+In a motor sport competition, a player's points total for the season is the sum of all the points earned in each race, but the three worst results are not counted towards the total. Calculate the following player's score based on the points earned in each round:
+
+`"10,5,0,8,10,1,4,0,10,1"`
+
+### Question 8
+A chess board is an 8x8 grid, from a1 in the bottom left to h8 in the top right. A bishop can travel diagonally any number of squares. So for example a bishop on `c5` can go to `b4` or to `a3` in one move. Create an enumerable sequence of board positions that includes every square a bishop can move to in one move on an empty chess board, if its starting position is `c6`. e.g. output would include `b7, a8, b5, a4`
+
+### Question 9
+The following sequence has 100 entries. Sample it by taking every 5th value and discarding the rest. The output should begin with 24,53,77,...
+`"0,6,12,18,24,30,36,42,48,53,58,63,68,72,77,80,84,87,90,92,95,96,98,99,99,100,99,99,98,96,95,92,90,87,84,80,77,72,68,63,58,53,48,42,36,30,24,18,12,6,0,-6,-12,-18,-24,-30,-36,-42,-48,-53,-58,-63,-68,-72,-77,-80,-84,-87,-90,-92,-95,-96,-98,-99,-99,-100,-99,-99,-98,-96,-95,-92,-90,-87,-84,-80,-77,-72,-68,-63,-58,-53,-48,-42,-36,-30,-24,-18,-12,-6"`
+
+### Question 10
+Yes won the vote, but how many more Yes votes were there than No votes?
+"Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes"
+
+### Question 11
+Count how many have dogs, how many have cats, and how many have other pets. e.g. output would be a structure or sequence containing: Dog:5 Cat:3 Other:4
+`"Dog,Cat,Rabbit,Dog,Dog,Lizard,Cat,Cat,Dog,Rabbit,Guinea Pig,Dog"`
+
+
+## Level 3
+### Question 12
+The following string contains number of sales made per day in a month:
+
+`"1,2,1,1,0,3,1,0,0,2,4,1,0,0,0,0,2,1,0,3,1,0,0,0,6,1,3,0,0,0"`
+
+How long is the longest sequence of days without a sale? (in this example it's 4)
+
+### Question 13
+From the following list of names
+
+`"Santi Cazorla, Per Mertesacker, Alan Smith, Thierry Henry, Alex Song, Paul Merson, Alexis Sánchez, Robert Pires, Dennis Bergkamp, Sol Campbell"`
+
+find any groups of people who share the same initials as each other.
+
