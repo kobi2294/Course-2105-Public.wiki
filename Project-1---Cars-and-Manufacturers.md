@@ -38,7 +38,10 @@
 1. Present the car with the lowest Combined FE (with a proper title)
 2. Present the Avarage City FE
 3. Present the Number of different countries the manufacturers come from
-4. Present the 
+4. Present the Mfg with the highest avarage combined FE.
+    - Note - this is a little tricky, What we are testing here is the avarage combined FE of all cars of each specific manufacturer, and then we select the manufacturer where that number is the highest.
+
+
 
 
 
