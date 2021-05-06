@@ -13,6 +13,7 @@
 2. Collect user choice using `Console.Readline`
 3. And then point to the proper function according that whatever the user has selected
     - Please use `switch case` to choose the proper function
+4. **NOTE** - we do not store all the data in memory, but rather read it from `DataReader.GetAll*()` every time we need to run a query. We treat the files like databases so we read from them again whenever data is required
 
 ### Step 3 - Option 1: List of all manufacturers
 1. Present a list of all manufacturers sorted by the name
