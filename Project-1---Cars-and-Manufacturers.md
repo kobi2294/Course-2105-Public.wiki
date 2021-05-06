@@ -21,7 +21,7 @@
 ### Step 4 - Option 2: List of all vehicles of a specific manufacturer
 1. Present a list of all manufacturers, only names and index, sorted by name
 2. Ask the user to select manufacturer by index
-3. Present a list of all cars of this manufacturer ordered by model name
+3. Present a list of all cars of this manufacturer ordered by model name and then by number of cylinders
 
 ### Step 5 - Option 3: Number of cars per MFG
 1. Present a list of all Mfgs names
@@ -34,7 +34,11 @@
 4. Under each MFG present the 3 cars with the highest Combined FE of the MFG. For each car present the Model, Year, and Combined FE
 5. You can use `Console.ForegroundColor` property to present the manufacturer title in one color and the cars in another color
 
-
+### Step 7 - Option 5: General "Most"s
+1. Present the car with the lowest Combined FE (with a proper title)
+2. Present the Avarage City FE
+3. Present the Number of different countries the manufacturers come from
+4. Present the 
 
 
 
