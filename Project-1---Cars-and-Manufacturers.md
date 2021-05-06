@@ -20,12 +20,20 @@
 
 ### Step 4 - Option 2: List of all vehicles of a specific manufacturer
 1. Present a list of all manufacturers, only names and index, sorted by name
-2. Ask the userto select manufacturer by index
+2. Ask the user to select manufacturer by index
 3. Present a list of all cars of this manufacturer ordered by model name
 
 ### Step 5 - Option 3: Number of cars per MFG
 1. Present a list of all Mfgs names
 2. Next to each name, show the number of cars
+
+### Step 6 - Option 4: Best cars of each MFG per countery
+1. Present a list of distinct countries with index
+2. Ask the user to select a country by index
+3. Show a list of manufacturers in that country
+4. Under each MFG present the 3 cars with the highest Combined FE of the MFG. For each car present the Model, Year, and Combined FE
+5. You can use `Console.ForegroundColor` property to present the manufacturer title in one color and the cars in another color
+
 
 
 
