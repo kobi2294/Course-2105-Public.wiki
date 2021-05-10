@@ -15,7 +15,19 @@
 * We also saw that you can send async delegates as value to parameter of type `Func<Task>`
 
 ### Introduction to Asp.net
+* We talked about ASP.net and saw that it is implemented using a **Pipeline**
+* We said that the pipeline consists of `Middleware`s, each middleware is allowed to get the request and affect the response
+* We saw that each middleware can choose the either pass control to the next middleware or shortcut the pipeline
+* We learned the ASP.net comes with a collection of prebuilt middlewares
 
 ### Middlewares
+* We learned how to use `app.Run` to define the last middleware in the pipeline
+* We learned that we can use `App.Use` to define a middlware that can optionally call the next middleware
+* We learned that we can use `App.Map` to branch to an alternative pipeline
+* We learned that we can build more `Best Practice Compatible` middlware by implementing a class that:
+    - Takes a `RequestDelegate` in the constructor
+    - Implements an `Invoke` method returning a `Task`
+    - The `Invoke` method should take an `HttpContext` parameter to access the request and affect the response
 
 ### Introduction to WebAPI
+
