@@ -21,6 +21,7 @@
 * We saw the `Select` Operator which projects a each value to a new value
 * We saw that `Select` has a variation where the projection method also accepts the index of each element
 * We saw that `SelectMany` is another projection operator that also `flattens` an enumerable of enumerables
+* Conversion operators such as `Cast<T>` do not change the value of each value but expose it as another type
 
 ### Aggregation Operators
 * We talked about the concept of **Aggregation Operator** which is an operator that turns an enumerable into a single value
@@ -30,39 +31,40 @@
    - One simple version that simply applies an aggregation function on each item
    - One more complicated version that defines a seed of a certain type and aggregates the accumulated seed with each value
    - One slightly more sophisticated version that also applies a final projection from the accumulated value to the final result
+* We saw a subset of aggregation operators called `Element Operators` that return a single element from the enumerable.
+    - `First`, `Last` reutrn the first or last element respectively
+    - `First`, `Last` can also take a confition as parameter and then the returned item is the first(last) that fulfils the condition
+    - `FirstOrDefault`, `LastOrDefault` return null (or default T) if there is no element that fulfils the condition
 
 ### Filterting Operators
 * We talked about the concept of **Filtering Operator** which is an operator that turns an enumerable into another enumerable that only exposes a subset of the original values
 * We talked about `Skip`, `Take`, `SkipWhile`, `TakeWhile` which returns a partition of the original enumerable
+* We talked about `Where` as the ultimate filtering operator, that filters by condition
+* `OfType` is an operator that filters items by their type.
+
+### Ordering Operators
+* We talked about `OrderBy` and `OrderByDescending` which accept a "key selector" and then return the enumerable ordered by the selected key
+* We talked about `ThenBy` and `ThenByDescending` which add a sub-key to the sorting order
+
+### Grouping Operators
+* `GroupBy` is an operator that converts an enumerable of items, into an enumerable of groups of items. It accepts a key selector method that selects the key from each item, and the grouping is done by that key.
+* Each group is of type `IGrouping<K, T>` where `K` is the type of key that the items where grouped by, and T is the type of items.
+* `IGrouping` is an extension of `IEnumerable` so it also represents all the items in the group. You can run `foreach` on an iGrouping and apply all the LINQ methods on it.
+
+### Combine operators
+* Combine operators take 2 (or more) enumerables as input and produce an enumerable that mixes them
+* One subset of operators are the **Set operators** such as `Union`, `Intersect`, `Except`, `Distinct`
+* `Zip` operator produces an enuemrable of tuples, where one item comes from the first enumerable and the other from the second
+
+### Data Structure Producers
+* Some operators run over the entire enumerable and place the items into a data structure
+* `ToList`, `ToArray`, `ToHashset` produce the respective data structures
+* `ToDictionary` produces a dictionary and take a key selector as parameter
+* `Lookups` are like dictionaries but each key may have many items, not just one. `ToLookup` is an operator that produces such structure and it also takes a key selector as parameter.
 
 
 
-### Equatable and Comparable
-* We have created a class `Person` that implements `IComparable<Person>` thus providing it with a default order
-* We have created a special `Person Comparer` that implements an alternative order
-* We sorted an array of people once by the natural order and once by the alternative order
-* We have implemented logic to check for equalities between two `Person` objects
 
-### Collections in .NET
-* We have discussed the various types of collections that we have in .net and what they are specifically good for
-    - `List<T>` - Ordered collection that allows Fast random access by index (O(1)), avarage modification (o(1), O(N)), and slow find operations (O(N))
-    - `Dictionary<K, T>` - Store items by keys instead of indices. random access by key: O(1) (or very close to, depends on hashing algorithm) Add and remove like `List`. Find operations are O(1) by key and O(N) by value
-    - `HashSet<T>` - Very fast access, modifications, and find, but do not support order (no notion of index).
-    - `LinkedList<T>` - Allows to add and remove items quickly but random access falls to O(N)
-    - We have also discussed `SortedSet`, `SortedList`, `SortedDictionary`, `Stack` and `Queue` briefly
 
-### Delegates in .NET
-* We talked about the fact that a delegate inludes a function pointer and a reference to the target instance
-* We have seen how we declared delegates in .net 1 using the `delegate` keyword.
-* We have seen how to instantiate a new delegate ".net 1" style
-* We have seen how .net 2 allowed us to remove the `new` keyword when creating a new delegate
-* We have seen how .net 2 allowed us to create anonymous methods
-* We briefly touched the concept of "Closure" where the variables in the scope where the function is defined are captured in an auto generated class
-* We moved on to .net 3 and used lambda expressions instead of anonymous methods
-* Finally we used the .net 4 `Action` and `Func` classes instead of declaring a delegate type
 
-### Events
-* We talked about `Multicast` delegates that allow to chain a collection of delegates into a single instance
-* We talked about the immutablity of the Delegate instance
-* We used the same concept to create `event`
-* We have discussed a possible memory leak when using events and how to avoid it
+
