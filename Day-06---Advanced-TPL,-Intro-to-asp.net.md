@@ -59,4 +59,16 @@ We saw that we have 8 different ways to create a task
         * 403: Forbidden (The user is not allowed to get the entity)
         * 404: Not found (the entity does not exist)
         * **5?? Category: Internal Error**
+
+### JSON Server and our first Web API app
+* We have seen how to download a tool called **json-server** (written in javascript) which is a quick tiny tool that serves a json file as restful service and allows to modify the json file through it
+* We used it to run an example of `localhost:3000` and practice how to run restfull requests
+* We installed a tool called **Postman** that helps us to edit and send HTTP requests
+* We created a new .net project of type `ASP.net` application
+* We understood that asp.net is a layer on top of .net, that helps us with web applications
+* We enumerated the technlogies that rely on asp.net and add specific abilities: 
+    - **Web Forms and Web Pages**: `aspx` files
+    - **MVC.net**: cshtml files, Razor engine and supporting the Model-View-Controller pattern
+    - **Web API**: Restful API implementation on .net
+* We created our first sample WEB API project
       
