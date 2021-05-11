@@ -30,4 +30,18 @@
     - The `Invoke` method should take an `HttpContext` parameter to access the request and affect the response
 
 ### Introduction to WebAPI
+* We talked a little about **Reflection attributes** as ways to decorate classes and properties with extra information that can be used by engines developed in .net
+* We saw how to create Web API controllers and understood that they are classes that encapsulate several URL methods
+* We saw how to create a web method and describe the route that points to that controller method
+* We saw 3 binding techniques
+    - URL binding: where we describe the URL template with placeholders in the method attribute and then add a parameter with the same name as the placeholder.
+    - Body binding: where we add a `[FromBody]` attribute to one of the parameters, indicating that this value comes from the body of the request
+    - Query binding: where the value of a parameter comes from the query part of the url. We use `[FromQuery]` attribute to indicate that.
+* We implemented a few controller methods to support **CRUD** operations. 
+    - GET method to query data (using optional query parameters)
+    - POST method to add data
+    - DELETE method to remove data
+    - PUT method to replace data
+
+
 
