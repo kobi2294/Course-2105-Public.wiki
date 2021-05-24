@@ -2,6 +2,13 @@
 ## Overview
 In this exercise we will practice working with javascript in the browser and in nodeJS
 
+## Goals
+* Practice working with Javascript functions and objects
+* Practice defining constructor functions
+* Practice using the prototype to share functionality between objects of the same constructor
+* Practice running the same Javascript both as nodeJS app and as web app.
+* Challange - Practice solving the "lost `this`" problem
+
 ## Step 1 - Create an empty web app skeleton
 * Create a new folder called `ex1-js`
 * Create a file `index.html` inside of it
