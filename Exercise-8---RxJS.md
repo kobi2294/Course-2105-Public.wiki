@@ -1,4 +1,5 @@
 # Exercise 8 - Reactive X in Angular
+## Exercise name: **Day 17/rx-colors**
 ## Goals
 * Practice using `Services` in angular
 * Practice implementing stateful services using `BehaviorSubject`
