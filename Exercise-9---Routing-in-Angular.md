@@ -36,3 +36,18 @@ In this exercise we will write a jokes search engine. The user can browse throug
     - Implement a method: `getJoke(keyword: string, index: number): Promise<Joke>` to return a single joke
     - Note you can use the http query params: q, _start and _limit to make `json-server` return a single joke from a specfici full text search by index
     - For more information on json-server options, refer to the [manual](https://www.npmjs.com/package/json-server#getting-started)
+
+## Step 4 - The Search page
+* Implement the search page so that the user enters a keyword
+* When the user clicks "Search" button, route to /joke/[the keyword]/0 - which is the address of the first joke in the list of results of that specific keyword
+
+## Step 5 - The Joke page
+* Use the parameters from the route, and the service you wrote, to create an observable of joke
+* Present the joke in the UI
+    - Make sure to present the setup as a bold title and the punchline under it
+    - Also show on the screen the "type" of joke
+* Add a "Next" and "Prev" buttons that move to the next joke in the same result by increasing the index
+* Add a "New Search" button that takes you to the "search" page to start a new search
+
+
+
