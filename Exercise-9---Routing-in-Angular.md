@@ -49,5 +49,16 @@ In this exercise we will write a jokes search engine. The user can browse throug
 * Add a "Next" and "Prev" buttons that move to the next joke in the same result by increasing the index
 * Add a "New Search" button that takes you to the "search" page to start a new search
 
+## Special Challange 1 - Types
+* Add a method to the service that returns a distinct list of types (knock-knock, programming, general...)
+* In the search page, allow the user to select a single type of jokes and search only from there
+* Of course, you need to also add it to the URL...
+
+## Special Challange 2 - Hidden Punchline
+* Each joke has a setup and a punchline - try to show only the setup, initially, with a button that the user clicks on to show the punchline
+* Note - that since we are using reactive - it's not as simple as it may look because you need to reset the punchline to hidden everytime the user moves to the next joke...
+* Still - with a few reactive tricks, you can solve it. Its even a little similar to an example we did in class :-)
+
+ENJOY!
 
 
