@@ -15,5 +15,24 @@ In this exercise we will write a jokes search engine. The user can browse throug
 * Create a `server` folder
 * Download the [following file](https://github.com/kobi2294/Course-2105-Public/blob/main/Resources/Ex9/jokes.json) into the server folder
 * Install `json-server` from `npm` in case you have not already (make sure to install globally)
-* Run the json server on the jokes.json file. This will serve 387 jokes for your viewing pleasure :-)
+* Run the json server on the jokes.json file. This will serve 387 jokes on port 3000 for your viewing pleasure :-)
 
+## Step 2 - Application routing skeleton
+* Create a new app and call it **Day 18/jokes-routing**
+* Make sure to create it **WITH ROUTING**
+* Add 2 empty (for now) components
+    - search-page
+    - joke-page
+* Configure the router to support 2 paths
+    - search - will present the search page
+    - joke/:keyword/:index - will present a specific joke according to the keyword searched and the index of the joke in the results list
+* Configure the router to redirect the empty path to the search page
+* Place a `router-outlet` in the root component
+* Make sure you autmatically enter the search page
+
+## Step 3 - Service
+* Create a `Joke` type that represents the structure of each joke. You can use 
+* Create a service that will use Http to query the server running in port 3000
+    - Implement a method: `getJoke(keyword: string, index: number): Promise<Joke>` to return a single joke
+    - Note you can use the http query params: q, _start and _limit to make `json-server` return a single joke from a specfici full text search by index
+    - For more information on json-server options, refer to the [manual](https://www.npmjs.com/package/json-server#getting-started)
