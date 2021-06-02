@@ -1,4 +1,4 @@
-## Day 18 - RxJs Operators
+## Day 17 - RxJs Operators
 ### Projects:
 |     |     |
 | --- | --- |
